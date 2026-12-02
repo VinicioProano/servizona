@@ -1,0 +1,94 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descargar ServiZona</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4f7fb;
+    font-family: Arial, sans-serif;
+    padding: 24px;
+}
+.contenedor {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px 25px;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 10px 35px #00000012;
+    text-align: center;
+}
+.marca {
+    color: #0d47a1;
+    font-size: 26px;
+    font-weight: bold;
+}
+.lema {
+    font-size: 10px;
+    color: #607d8b;
+    margin-top: 8px;
+}
+h1 {
+    color: #1565c0;
+    font-size: 36px;
+    margin: 40px 0;
+}
+.boton {
+    display: block;
+    width: 100%;
+    padding: 18px 12px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+.descargar {
+    background: #1565c0;
+    color: white;
+    border: none;
+}
+.salir {
+    margin-top: 18px;
+    background: white;
+    color: #1565c0;
+    border: 2px solid #1565c0;
+}
+</style>
+</head>
+<body>
+<main class="contenedor">
+    <div class="marca">ProviServGroup</div>
+    <div class="lema">
+        SOLUCIONES QUE IMPULSAN TU NEGOCIO
+    </div>
+    <h1>ServiZona</h1>
+
+    <a class="boton descargar"
+       href="https://github.com/VinicioProano/servizona/releases/latest/download/ServiZona.apk">
+        Descargar ServiZona
+    </a>
+
+    <button class="boton salir" onclick="salir()">
+        Salir
+    </button>
+</main>
+<script>
+function salir() {
+    window.close();
+    setTimeout(function () {
+        window.location.replace("about:blank");
+    }, 200);
+}
+</script>
+</body>
+</html>

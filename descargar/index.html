@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -27,20 +27,18 @@ body {
     box-shadow: 0 10px 35px #00000012;
     text-align: center;
 }
-.marca {
-    color: #0d47a1;
-    font-size: 26px;
-    font-weight: bold;
-}
-.lema {
-    font-size: 10px;
-    color: #607d8b;
-    margin-top: 8px;
+.logo {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    max-height: 180px;
+    object-fit: contain;
+    margin: 0 auto;
 }
 h1 {
     color: #1565c0;
     font-size: 36px;
-    margin: 40px 0;
+    margin: 30px 0 40px;
 }
 .boton {
     display: block;
@@ -67,10 +65,11 @@ h1 {
 </head>
 <body>
 <main class="contenedor">
-    <div class="marca">ProviServGroup</div>
-    <div class="lema">
-        SOLUCIONES QUE IMPULSAN TU NEGOCIO
-    </div>
+
+    <img class="logo"
+         src="./logo-proviservgroup.png"
+         alt="ProviServGroup">
+
     <h1>ServiZona</h1>
 
     <a class="boton descargar"
@@ -81,6 +80,7 @@ h1 {
     <button class="boton salir" onclick="salir()">
         Salir
     </button>
+
 </main>
 <script>
 function salir() {
